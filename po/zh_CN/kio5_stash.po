@@ -43,6 +43,3 @@ msgstr "复制到 MTP 的工作程序尚未完成开发。"
 #, kde-format
 msgid "Could not rename."
 msgstr "无法重命名。"
-
-#~ msgid "The file either does not exist or has not been stashed yet."
-#~ msgstr "该文件要么不存在，要么还没有被暂存。"
