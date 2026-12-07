@@ -38,6 +38,7 @@
         "Description[tr]": "Dizin değişikliklerini izler",
         "Description[ug]": "مۇندەرىجە ئۆزگىرىشىنى كۆزىتىدۇ",
         "Description[uk]": "Спостереження за змінами у каталогах",
+        "Description[uz]": "Jildlardagi özgarişlarni kuzatadi",
         "Description[zh_CN]": "监视目录的更改",
         "Description[zh_TW]": "監視目錄變更",
         "Name": "Stash KIO worker watcher",
@@ -73,6 +74,7 @@
         "Name[tr]": "Stash KIO işçi izleyicisi",
         "Name[ug]": "Stash KIO خىزمەتچى نازارەتچىسى",
         "Name[uk]": "Обробник KIO для спостереження за схованками",
+        "Name[uz]": "Stash KIO işçi kuzatuvçisi",
         "Name[zh_CN]": "暂存 KIO 工作程序监视程序",
         "Name[zh_TW]": "暫存 KIO worker 監控器",
         "ServiceTypes": [
